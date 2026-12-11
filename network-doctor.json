@@ -1,19 +1,19 @@
 {
-    "version": "2.4.5",
+    "version": "2.5.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/heymaikol/network-doctor/releases/download/v2.4.5/netdoc_2.4.5_windows_amd64.zip",
+            "url": "https://github.com/heymaikol/network-doctor/releases/download/v2.5.0/netdoc_2.5.0_windows_amd64.zip",
             "bin": [
                 "netdoc.exe"
             ],
-            "hash": "3563f9c4264812719a89fd012fa7c0fc972714c6755382cb19ecfcd3d6d6dc93"
+            "hash": "372332e365d78eaed171dc149e91c3a30008da5beb7e9affbdb23d4197ff04d5"
         },
         "arm64": {
-            "url": "https://github.com/heymaikol/network-doctor/releases/download/v2.4.5/netdoc_2.4.5_windows_arm64.zip",
+            "url": "https://github.com/heymaikol/network-doctor/releases/download/v2.5.0/netdoc_2.5.0_windows_arm64.zip",
             "bin": [
                 "netdoc.exe"
             ],
-            "hash": "badc7bdf547da3638d84f93e4697233c4d72702119afd62fc447ab1ca9eca8e4"
+            "hash": "6a7757ba3d76029fa774bc173a2226a4814a32b965fcdcc7ac80af564dd6434b"
         }
     },
     "homepage": "https://networkdoctor.dev/",
